@@ -1,0 +1,573 @@
+{
+  "1448742745194889430": [
+    {
+      "category": "Numbers",
+      "roles": [
+        {
+          "name": "1.1",
+          "buttonStyle": "Secondary",
+          "roleId": "1450013162823745588"
+        },
+        {
+          "name": "1.2",
+          "buttonStyle": "Secondary",
+          "roleId": "1450013168234659992"
+        },
+        {
+          "name": "1.3",
+          "buttonStyle": "Secondary",
+          "roleId": "1450013173464957043"
+        },
+        {
+          "name": "2.1",
+          "buttonStyle": "Secondary",
+          "roleId": "1450013178657378355"
+        },
+        {
+          "name": "2.2",
+          "buttonStyle": "Secondary",
+          "roleId": "1450013184311427132"
+        }
+      ],
+      "mode": "unique",
+      "emoji": "",
+      "maxRoles": null,
+      "embedText": null,
+      "defaultButton": "Danger",
+      "filters": {
+        "blacklist": [],
+        "whitelist": []
+      }
+    },
+    {
+      "category": "Mental health",
+      "roles": [
+        {
+          "name": "Anxiety",
+          "buttonStyle": "Primary",
+          "roleId": "1449994374732582935"
+        },
+        {
+          "name": "Social Anxiety",
+          "buttonStyle": "Primary",
+          "roleId": "1449999951001161808"
+        },
+        {
+          "name": "Panic Disorder",
+          "buttonStyle": "Primary",
+          "roleId": "1449999955858161768"
+        },
+        {
+          "name": "Depression",
+          "buttonStyle": "Primary",
+          "roleId": "1449999961293848698"
+        },
+        {
+          "name": "Persistent Depression",
+          "buttonStyle": "Primary",
+          "roleId": "1449999966431875117"
+        },
+        {
+          "name": "PTSD",
+          "buttonStyle": "Primary",
+          "roleId": "1449999971880402956"
+        },
+        {
+          "name": "C-PTSD",
+          "buttonStyle": "Primary",
+          "roleId": "1449999976615645248"
+        },
+        {
+          "name": "OCD",
+          "buttonStyle": "Primary",
+          "roleId": "1449999981833486447"
+        },
+        {
+          "name": "Body Dysmorphia",
+          "buttonStyle": "Primary",
+          "roleId": "1449999986778439722"
+        },
+        {
+          "name": "Bipolar",
+          "buttonStyle": "Primary",
+          "roleId": "1449999991992090768"
+        },
+        {
+          "name": "ADHD",
+          "buttonStyle": "Primary",
+          "roleId": "1449999997167861852"
+        },
+        {
+          "name": "Autism",
+          "buttonStyle": "Primary",
+          "roleId": "1450000002142306407"
+        },
+        {
+          "name": "Tourettes / Tics",
+          "buttonStyle": "Primary",
+          "roleId": "1450000007389515787"
+        },
+        {
+          "name": "Eating Disorder",
+          "buttonStyle": "Primary",
+          "roleId": "1450000012473008178"
+        },
+        {
+          "name": "ARFID",
+          "buttonStyle": "Primary",
+          "roleId": "1450000017589796935"
+        },
+        {
+          "name": "Substance Recovery",
+          "buttonStyle": "Primary",
+          "roleId": "1450000022555988020"
+        },
+        {
+          "name": "Borderline Personality Disorder",
+          "buttonStyle": "Primary",
+          "roleId": "1450000027777761320"
+        },
+        {
+          "name": "Avoidant Personality Disorder",
+          "buttonStyle": "Primary",
+          "roleId": "1450000032865587263"
+        },
+        {
+          "name": "Dissociative Disorder",
+          "buttonStyle": "Primary",
+          "roleId": "1450000040222527582"
+        },
+        {
+          "name": "DID",
+          "buttonStyle": "Primary",
+          "roleId": "1450000045599358996"
+        },
+        {
+          "name": "Depersonalization/Derealization",
+          "buttonStyle": "Primary",
+          "roleId": "1450000050649432156"
+        },
+        {
+          "name": "Schizophrenia",
+          "buttonStyle": "Primary",
+          "roleId": "1450000056223797299"
+        },
+        {
+          "name": "Psychotic Disorder",
+          "buttonStyle": "Primary",
+          "roleId": "1450000061307289722"
+        },
+        {
+          "name": "Insomnia / Sleep Disorder",
+          "buttonStyle": "Primary",
+          "roleId": "1450000068034957453"
+        },
+        {
+          "name": "Anxiety, Depression, DID, ADHD, Eating Disorder",
+          "buttonStyle": "Primary",
+          "roleId": "1450011610591531172"
+        }
+      ],
+      "mode": "multiple",
+      "emoji": "",
+      "maxRoles": null,
+      "embedText": null,
+      "defaultButton": "Primary",
+      "filters": {
+        "blacklist": [],
+        "whitelist": []
+      }
+    },
+    {
+      "category": "test",
+      "roles": [
+        {
+          "name": "test1",
+          "buttonStyle": "Success",
+          "roleId": "1450124472551211073"
+        },
+        {
+          "name": "1",
+          "buttonStyle": "Danger",
+          "roleId": "1450118480996335667"
+        }
+      ],
+      "mode": "multiple",
+      "emoji": "",
+      "maxRoles": null,
+      "embedText": null,
+      "defaultButton": "Danger",
+      "filters": {
+        "blacklist": [],
+        "whitelist": []
+      }
+    }
+  ],
+  "1450141312786628641": [
+    {
+      "category": "test",
+      "roles": [
+        {
+          "name": "one",
+          "buttonStyle": "Success",
+          "roleId": "1450146949423567152"
+        },
+        {
+          "name": "1",
+          "buttonStyle": "Success",
+          "roleId": "1450148119298834605"
+        },
+        {
+          "name": "2",
+          "buttonStyle": "Success",
+          "roleId": "1450148128425639998"
+        },
+        {
+          "name": "3",
+          "buttonStyle": "Success",
+          "roleId": "1450148131055337504"
+        }
+      ],
+      "mode": "multiple",
+      "emoji": "",
+      "maxRoles": null,
+      "embedText": null,
+      "defaultButton": "Success",
+      "filters": {
+        "blacklist": [],
+        "whitelist": []
+      }
+    },
+    {
+      "category": "testV.2",
+      "roles": [
+        {
+          "name": "A",
+          "buttonStyle": "Danger",
+          "roleId": "1450154335496306986"
+        },
+        {
+          "name": "B",
+          "buttonStyle": "Success",
+          "roleId": "1450154338646495306"
+        },
+        {
+          "name": "C",
+          "buttonStyle": "Secondary",
+          "roleId": "1450154341733499034"
+        },
+        {
+          "name": "D",
+          "buttonStyle": "Primary",
+          "roleId": "1450154344606339234"
+        }
+      ],
+      "mode": "multiple",
+      "emoji": "",
+      "maxRoles": null,
+      "embedText": "SOMETHING CUTE",
+      "defaultButton": "Secondary",
+      "filters": {
+        "blacklist": [],
+        "whitelist": []
+      }
+    }
+  ],
+  "1450141567997186292": [
+    {
+      "category": "test",
+      "roles": [
+        {
+          "name": "1",
+          "buttonStyle": "Secondary",
+          "roleId": "1450154183868027006"
+        },
+        {
+          "name": "2",
+          "buttonStyle": "Secondary",
+          "roleId": "1450154186401382502"
+        },
+        {
+          "name": "3",
+          "buttonStyle": "Secondary",
+          "roleId": "1450154189975195779"
+        },
+        {
+          "name": "4",
+          "buttonStyle": "Secondary",
+          "roleId": "1450154192873459712"
+        }
+      ],
+      "mode": "multiple",
+      "emoji": "",
+      "maxRoles": null,
+      "embedText": null,
+      "defaultButton": "Secondary",
+      "filters": {
+        "blacklist": [],
+        "whitelist": []
+      }
+    }
+  ],
+  "1447766236594311332": [
+    {
+      "category": "Mental Health Roles",
+      "roles": [
+        {
+          "name": "* Anxiety",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005066814849067"
+        },
+        {
+          "name": "* Social Anxiety",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005072015527956"
+        },
+        {
+          "name": "* Panic Disorder",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005076763480167"
+        },
+        {
+          "name": "* Depression",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005082304413818"
+        },
+        {
+          "name": "* PTSD",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005092248846349"
+        },
+        {
+          "name": "* C-PTSD",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005097768554536"
+        },
+        {
+          "name": "* OCD",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005102629879946"
+        },
+        {
+          "name": "* Body Dysmorphia",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005107637751849"
+        },
+        {
+          "name": "* Bipolar",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005113354588252"
+        },
+        {
+          "name": "* ADHD",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005118031237122"
+        },
+        {
+          "name": "* Autism",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005123584622592"
+        },
+        {
+          "name": "* Tourettes / Tics",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005128286568449"
+        },
+        {
+          "name": "* Eating Disorder",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005133730775142"
+        },
+        {
+          "name": "* ARFID",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005139623641119"
+        },
+        {
+          "name": "* Substance Recovery",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005144967184567"
+        },
+        {
+          "name": "* Borderline Personality Disorder",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005149639774290"
+        },
+        {
+          "name": "* Avoidant Personality Disorder",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005155042037830"
+        },
+        {
+          "name": "* Dissociative Disorder",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005160435908770"
+        },
+        {
+          "name": "* DID",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005165146116279"
+        },
+        {
+          "name": "* Depersonalization/Derealization",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005170321756231"
+        },
+        {
+          "name": "* Schizophrenia",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005175413641286"
+        },
+        {
+          "name": "* Psychotic Disorder",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005180325040251"
+        },
+        {
+          "name": "* Insomnia / Sleep Disorder",
+          "buttonStyle": "Secondary",
+          "roleId": "1450005185815642142"
+        }
+      ],
+      "mode": "multiple",
+      "emoji": "",
+      "maxRoles": null,
+      "embedText": null,
+      "defaultButton": "Secondary",
+      "filters": {
+        "blacklist": [],
+        "whitelist": []
+      }
+    },
+    {
+      "category": "Favorites",
+      "roles": [],
+      "mode": "multiple",
+      "emoji": "",
+      "maxRoles": null,
+      "embedText": null,
+      "defaultButton": "Secondary",
+      "filters": {
+        "blacklist": [],
+        "whitelist": []
+      }
+    }
+  ],
+  "1450141818212716726": [
+    {
+      "category": "jojo",
+      "roles": [
+        {
+          "name": "joestar",
+          "buttonStyle": "Secondary",
+          "roleId": "1450175713033457666"
+        }
+      ],
+      "mode": "multiple",
+      "emoji": "🟣",
+      "maxRoles": null,
+      "embedText": null,
+      "defaultButton": "Secondary",
+      "filters": {
+        "blacklist": [],
+        "whitelist": []
+      }
+    }
+  ],
+  "1443865950654038068": [
+    {
+      "category": "Mental Health Roles",
+      "roles": [
+        {
+          "name": "Anxiety",
+          "buttonStyle": "Secondary",
+          "roleId": "1450180479327273148"
+        },
+        {
+          "name": "Social Anxiety",
+          "buttonStyle": "Secondary",
+          "roleId": "1450180482263416873"
+        },
+        {
+          "name": "Panic Disorder",
+          "buttonStyle": "Secondary",
+          "roleId": "1450180485136519288"
+        },
+        {
+          "name": "Depression  Persistent",
+          "buttonStyle": "Secondary",
+          "roleId": "1450180488475181057"
+        },
+        {
+          "name": "Depression",
+          "buttonStyle": "Secondary",
+          "roleId": "1450182573937397841"
+        },
+        {
+          "name": "Persistent Depression",
+          "buttonStyle": "Secondary",
+          "roleId": "1450182577272131644"
+        },
+        {
+          "name": "PTSD",
+          "buttonStyle": "Secondary",
+          "roleId": "1450182583190294679"
+        },
+        {
+          "name": "OCD",
+          "buttonStyle": "Secondary",
+          "roleId": "1450182587879395433"
+        },
+        {
+          "name": "Body Dysmorphia",
+          "buttonStyle": "Secondary",
+          "roleId": "1450182591561990348"
+        },
+        {
+          "name": "Bipolar",
+          "buttonStyle": "Secondary",
+          "roleId": "1450182595189936251"
+        },
+        {
+          "name": "ADHD",
+          "buttonStyle": "Secondary",
+          "roleId": "1450182597564170451"
+        },
+        {
+          "name": "Autism",
+          "buttonStyle": "Secondary",
+          "roleId": "1450182600890122363"
+        },
+        {
+          "name": "Tourette’s / Tics",
+          "buttonStyle": "Secondary",
+          "roleId": "1450182603536863378"
+        }
+      ],
+      "mode": "multiple",
+      "emoji": "",
+      "maxRoles": null,
+      "embedText": null,
+      "defaultButton": "Secondary",
+      "filters": {
+        "blacklist": [],
+        "whitelist": []
+      }
+    }
+  ],
+  "1450000400517435515": [
+    {
+      "category": "self identified disorders",
+      "roles": [],
+      "mode": "multiple",
+      "emoji": "",
+      "maxRoles": null,
+      "embedText": null,
+      "defaultButton": "Secondary",
+      "filters": {
+        "blacklist": [],
+        "whitelist": []
+      }
+    }
+  ]
+}

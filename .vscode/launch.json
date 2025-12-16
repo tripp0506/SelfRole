@@ -1,0 +1,38 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Launch: Discord Bot",
+            "program": "${workspaceFolder}/index.js",
+            "cwd": "${workspaceFolder}",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "runtimeArgs": [
+                "--enable-source-maps"
+            ],
+            "env": {
+                "DISCORD_TOKEN": "${input:discordToken}",
+                "CLIENT_ID": "${input:clientId}",
+                "LOG_LEVEL": "info"
+            },
+            "console": "integratedTerminal"
+        }
+    ],
+    "inputs": [
+        {
+            "id": "discordToken",
+            "description": "Enter your Discord bot token (never stored)",
+            "type": "promptString",
+            "default": ""
+        },
+        {
+            "id": "clientId",
+            "description": "Enter your application client ID (optional)",
+            "type": "promptString",
+            "default": ""
+        }
+    ]
+}
